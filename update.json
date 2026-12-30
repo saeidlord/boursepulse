@@ -1,17 +1,17 @@
 {
   "app": "بورس‌پالس",
-  "versionName": "1.7",
-  "versionCode": 8,
+  "versionName": "1.8",
+  "versionCode": 9,
   "package": "ir.saeid.boursepulse",
   "apk": "boursepulse.apk",
   "apkUrlB64": "https://raw.githubusercontent.com/saeidlord/boursepulse/main/boursepulse.apk.b64",
-  "size": 497447,
-  "sha256": "95ea6cc3d8c7dad310f9085df1fc07fe261d6cf7352c938c6117842eed15f032",
+  "size": 501543,
+  "sha256": "2f8ea377bf2477fbad26f19e2e9fe4c859640c050f3915a5592b16cf1c827edf",
   "creator": "سعید اسعدی",
-  "notesFa": "توضیحات اضافی حذف شد؛ برنامه سبک‌تر و تمیزتر شد",
-  "addedFa": [],
-  "fixedFa": [
-    "حذف توضیحات بلند و تاریخچه نسخه‌ها از داخل برنامه"
+  "notesFa": "همه تاریخ‌ها شمسی شد",
+  "addedFa": [
+    "همه تاریخ‌ها شمسی شد"
   ],
+  "fixedFa": [],
   "publishedAt": "2026-12-30"
 }
